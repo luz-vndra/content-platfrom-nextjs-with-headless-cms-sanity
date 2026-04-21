@@ -1,5 +1,7 @@
 import { getAllPosts } from "@/lib/api"
 import BlogList from "@/components/blog/BlogList"
+import { urlFor } from "@/lib/sanity.image";
+import Image from "next/image";
 
 export const revalidate = 60 // ISR fallback
 

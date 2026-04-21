@@ -3,16 +3,18 @@ export const getAllPostsQuery = `
     _id,
     title,
     slug,
-    publishedAt
+    publishedAt,
+    mainImage
   }
-`
+`;
 
 export const getPostBySlugQuery = `
   *[_type == "post" && slug.current == $slug][0] {
     _id,
     title,
     slug,
-    publishedAt,
+    publishdAt,
+    mainImage,
     content
   }
-`
+`;
